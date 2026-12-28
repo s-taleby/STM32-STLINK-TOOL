@@ -8,6 +8,24 @@ STM32 ST-LINK Tool provides a simple menu-based interface to perform common STM3
 
 The tool is designed to make working with ST-LINK easier and faster.
 
+## Build and Firmware Upload
+
+One of the main advantages of this tool is its simplified firmware selection process.
+
+In the official ST-LINK Utility software, users may need to manually browse and select the firmware file again after each new build.
+
+This tool simplifies that workflow by providing an easier way to select and upload the newly generated firmware file.
+
+### Benefits
+
+- No need to repeatedly navigate through folders in the official software.
+- Easier selection of updated HEX or BIN files after each build.
+- Faster and more convenient firmware programming.
+- Simple menu-based interface.
+- Reduced repetitive manual operations.
+
+The tool uses the ST-LINK command-line interface (CLI) to perform programming operations.
+
 ## Features
 
 - Detect connected STM32 microcontrollers.
