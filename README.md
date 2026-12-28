@@ -75,5 +75,12 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 Contributions, suggestions, and bug reports are welcome.
 
-<img width="1116" height="630" alt="2026-12-28 13_32_04-Settings" src="https://github.com/user-attachments/assets/4a5adcbd-3e2c-4fd0-a183-9ef1cdc9707b" />
-<img width="1116" height="630" alt="2026-12-28 13_32_04-Settings" src="https://github.com/user-attachments/assets/f63acd9c-d19d-45fe-a962-d403a8f55c5a" />
+## Screenshots
+
+### Main Menu
+
+![Main Menu](images/main-menu.jpg)
+
+### Programming
+
+![Programming](images/test.jpg)
